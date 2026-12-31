@@ -11,7 +11,7 @@ Skills for [Claude Code](https://code.claude.com/docs/en/skills). An agent start
 | [`do-issue`](do-issue/SKILL.md) | Implements one GitHub issue on its own branch and opens a pull request. |
 | [`store-dev-procedure`](store-dev-procedure/SKILL.md) | Agrees a project's development rules with you and stores them where later sessions load them. |
 
-The skills run only when you type their name, such as `/create-issue`. The issue skills need the [GitHub CLI](https://cli.github.com/) (`gh`), logged in.
+The skills run only when you type their name, such as `/create-issue`. The issue skills need the [GitHub CLI](https://cli.github.com/) (`gh`), logged in. They load the issue, the issue templates and the open issue titles when they start, so start them from the root of the repository.
 
 ## Install
 
