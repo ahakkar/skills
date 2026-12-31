@@ -1,15 +1,13 @@
 ---
 name: refine-issue
 description: Refine one issue
-argument-hint: "[issue-number] [instructions...]"
+argument-hint: "[issue-number]"
 arguments: [issue-number]
 disable-model-invocation: true
 allowed-tools: Bash(gh issue view *) Bash(gh issue list *)
 ---
 
-- What the user typed after the command: $ARGUMENTS
-- The first word is the issue number. Anything after it is the user's own instructions for this run. They override this skill's defaults where the two conflict.
-- If issue number is missing, or the first word is not an issue number, stop work and ask what the issue number is.
+- Arguments: $ARGUMENTS. Anything after the issue number is the user's own instructions.
 - The goal is to refine an existing issue number #$issue-number in GitHub, using gh commandline tool. The issue might be stale, so out of date, or perhaps too big? 
 - The only output of the task at hand is refine $issue-number at GitHub.
 - Would this issue overlap with an existing issue, is it a duplicate? Check the open issues below before acting, and read the ones that look close.

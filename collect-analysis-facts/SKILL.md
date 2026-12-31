@@ -1,13 +1,12 @@
 ---
 name: collect-analysis-facts
 description: Collect evidence-based facts about an agent-assisted analysis into a markdown file.
-argument-hint: "[analysis-dir] [instructions...]"
+argument-hint: "[analysis-dir]"
 arguments: [analysis-dir]
 disable-model-invocation: true
 ---
 
-- What the user typed after the command: $ARGUMENTS
-- The first word is the analysis folder. Anything after it is the user's own instructions for this run. They override this skill's defaults where the two conflict.
+- Arguments: $ARGUMENTS. Anything after the analysis folder is the user's own instructions.
 - Collect facts about the analysis project at $analysis-dir.
 - Answer only from evidence you can see: 
   - The project's chat history
