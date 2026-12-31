@@ -7,7 +7,7 @@ disable-model-invocation: true
 allowed-tools: Bash(gh issue view *) Bash(gh issue list *)
 ---
 
-- Arguments: $ARGUMENTS. Anything after the issue number is the user's own instructions.
+- Arguments: $ARGUMENTS
 - The goal is to refine an existing issue number #$issue-number in GitHub, using gh commandline tool. The issue might be stale, so out of date, or perhaps too big? 
 - The only output of the task at hand is refine $issue-number at GitHub.
 - Would this issue overlap with an existing issue, is it a duplicate? Check the open issues below before acting, and read the ones that look close.

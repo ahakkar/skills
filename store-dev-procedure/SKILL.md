@@ -6,7 +6,7 @@ arguments: [username]
 disable-model-invocation: true
 ---
 
-Arguments: $ARGUMENTS. Anything after the username is the user's own instructions.
+Arguments: $ARGUMENTS
 
 First check git branch. If not in main, switch to main and pull latest changes from origin. If git is not initialized, stop and report to user.
 

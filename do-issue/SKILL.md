@@ -7,7 +7,7 @@ disable-model-invocation: true
 allowed-tools: Bash(gh issue view *)
 ---
 
-- Arguments: $ARGUMENTS. Anything after the issue number is the user's own instructions.
+- Arguments: $ARGUMENTS
 - If issue number is missing, stop work and ask what the issue number is.
 - Do not use git worktrees unless separately instructed to use a worktree by the user. AGENTS.md may contain instructions on how to use Worktrees, if user requests to use worktrees. AGENTS.md instruction is not an user request to use worktrees.
 - Pick up issue #$issue (loaded below) from GitHub, starting from a fresh pull of main, and create a new issue branch.

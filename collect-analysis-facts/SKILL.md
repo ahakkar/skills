@@ -6,7 +6,7 @@ arguments: [analysis-dir]
 disable-model-invocation: true
 ---
 
-- Arguments: $ARGUMENTS. Anything after the analysis folder is the user's own instructions.
+- Arguments: $ARGUMENTS
 - Collect facts about the analysis project at $analysis-dir.
 - Answer only from evidence you can see: 
   - The project's chat history
