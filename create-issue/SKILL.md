@@ -2,7 +2,6 @@
 name: create-issue
 description: Create one issue
 argument-hint: "[issue]"
-arguments: [issue]
 disable-model-invocation: true
 allowed-tools: Bash(gh issue list *)
 ---
@@ -13,7 +12,7 @@ allowed-tools: Bash(gh issue list *)
 - Would this issue overlap with an existing issue, is it a duplicate? Check the open issues below before acting, and read the ones that look close.
 - When you need to examine the program's docs and code, switch to main branch and pull the latest changes from remote.
 - Suggest the issue contents briefly to user, they must confirm that the suggestion is OK before creating the actual issue to GitHub.
-- What the new issue is initially about, description is provided by user: $issue.
+- What the new issue is initially about, description is provided by user: $ARGUMENTS.
 
 If something is unclear, ask clarifying questions from user before drafting the issue.
 
