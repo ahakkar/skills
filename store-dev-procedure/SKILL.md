@@ -1,10 +1,14 @@
 ---
 name: store-dev-procedure
 description: Set up and persist this project's development procedure (spec-driven dev, lint, coverage, typing)
-argument-hint: "[username]"
+argument-hint: "[username] [instructions...]"
 arguments: [username]
 disable-model-invocation: true
 ---
+
+What the user typed after the command: $ARGUMENTS
+
+The first word is the GitHub username. Anything after it is the user's own instructions for this run. They override this skill's defaults where the two conflict.
 
 First check git branch. If not in main, switch to main and pull latest changes from origin. If git is not initialized, stop and report to user.
 

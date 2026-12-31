@@ -9,9 +9,10 @@ Skills for [Claude Code](https://code.claude.com/docs/en/skills). An agent start
 | [`create-issue`](create-issue/SKILL.md) | Drafts a GitHub issue, checks for duplicates and creates it once you approve. |
 | [`refine-issue`](refine-issue/SKILL.md) | Updates a stale GitHub issue or suggests how to split one that is too big. |
 | [`do-issue`](do-issue/SKILL.md) | Implements one GitHub issue on its own branch and opens a pull request. |
+| [`finish-pr`](finish-pr/SKILL.md) | Cleans up after a merged pull request: removes its worktree and local branch if nothing in them is unmerged. |
 | [`store-dev-procedure`](store-dev-procedure/SKILL.md) | Agrees a project's development rules with you and stores them where later sessions load them. |
 
-The skills run only when you type their name, such as `/create-issue`. The issue skills need the [GitHub CLI](https://cli.github.com/) (`gh`), logged in.
+The skills run only when you type their name, such as `/create-issue`. You can add instructions of your own at the end, after the issue number or other argument if the skill takes one: `/do-issue 125 - in new git worktree please`. The issue skills need the [GitHub CLI](https://cli.github.com/) (`gh`), logged in.
 
 When you start an issue skill, Claude Code itself (the program in your terminal, not the AI model) runs the `gh` and `git` commands marked `` !`command` `` in `SKILL.md` and puts their output in the skill text. The model gets the issue, the issue templates or the open issue titles from the start, without having to fetch them. Start these skills from the root of the repository, or the templates are not found.
 
