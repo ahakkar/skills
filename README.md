@@ -13,6 +13,10 @@ Skills for [Claude Code](https://code.claude.com/docs/en/skills). An agent start
 
 The skills run only when you type their name, such as `/create-issue`. The issue skills need the [GitHub CLI](https://cli.github.com/) (`gh`), logged in.
 
+When you start an issue skill, Claude Code itself (the program in your terminal, not the AI model) runs the `gh` and `git` commands marked `` !`command` `` in `SKILL.md` and puts their output in the skill text. The model gets the issue, the issue templates or the open issue titles from the start, without having to fetch them. Start these skills from the root of the repository, or the templates are not found.
+
+The skills are meant mainly for Claude Code, because they use features of its own, such as these commands and arguments like `$issue`. Other agents that read `SKILL.md` files may not support them.
+
 ## Install
 
 If you have no `~/.claude/skills` folder yet, clone the repo as that folder:
