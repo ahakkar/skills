@@ -19,6 +19,7 @@ Read relevant looking tech choices (architecture, programming language) from spe
 - Issues and PRs on GitHub via gh.
 - No force push, no git clean.
 - Work is branch-based with PRs merged to main with squash merges.
+- Exception: if an epic has its own branch (e.g. `feat/369-calculated-light`), PRs of its sub-issues are squash merged to that branch. The epic branch is kept up to date by merging main into it, and is merged to main with a merge commit, which must be allowed in the GitHub settings of the project.
 - GitHub user $username approves and merges PRs manually, set them as reviewer for PRs.
 - Spec must be changed before work is done if planned work doesn't match spec.
 - Spec change is a different commit first, and implementation follows in later commits if both are done in the same PR.
